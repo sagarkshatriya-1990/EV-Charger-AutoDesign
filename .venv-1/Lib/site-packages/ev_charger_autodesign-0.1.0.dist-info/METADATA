@@ -1,0 +1,20 @@
+Metadata-Version: 2.4
+Name: ev-charger-autodesign
+Version: 0.1.0
+Summary: Automated multidisciplinary design platform for an 11 kW bidirectional EV charger.
+Author: Sagar Kshatriya
+License: Apache-2.0
+Keywords: bidirectional-ev-charger,power-electronics,control-engineering,cad-automation,simulation-automation,digital-engineering
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
+Requires-Dist: ruff>=0.6; extra == "dev"
+
+# Automation
+
+Cross-domain workflow and repository automation.
+
+## Status
+
+Initial repository structure created. Engineering content will be added through controlled project milestones.

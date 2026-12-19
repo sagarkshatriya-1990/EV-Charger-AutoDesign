@@ -1,0 +1,76 @@
+# 11 kW Bidirectional EV Charger Automated Design Platform
+
+https://github.com/YOUR_USERNAME/EV-Charger-AutoDesign/actions/workflows/ci.yml/badge.svg](https://github.com/YOUR_USERNAME/EV-Charger-AutoDesign/actions/workflows/ci.yml)
+
+## Overview
+
+This repository is a multidisciplinary engineering portfolio project for the
+automated preliminary design and evaluation of an 11 kW bidirectional electric
+vehicle charger.
+
+The project brings together power electronics, control engineering, circuit
+simulation, parametric CAD, thermal analysis, structural analysis,
+system-level modeling, design optimization, and AI-assisted engineering.
+
+## Project Objectives
+
+The platform is intended to demonstrate:
+
+- Requirements-driven engineering
+- Power-stage design and analytical verification
+- Automated circuit simulation
+- Control-loop modeling and validation
+- Parametric mechanical CAD
+- Automated meshing and solver execution
+- Thermal and structural assessment
+- System-level behavioral modeling
+- Multidisciplinary design optimization
+- AI-assisted engineering workflows
+- Reproducible software-development practices
+
+## Preliminary System Context
+
+The planned system is an 11 kW bidirectional EV charger containing:
+
+1. An AC-side protection and filtering subsystem
+2. A bidirectional active front end or PFC stage
+3. A high-voltage DC link
+4. An isolated bidirectional DC-DC converter
+5. Digital control and supervisory logic
+6. Sensing, protection, and communication interfaces
+7. A mechanically packaged and thermally managed power assembly
+
+Final topologies and operating parameters will be selected through documented
+requirements and architecture decisions.
+
+## Repository Areas
+
+| Area | Purpose |
+|---|---|
+| `docs/` | Requirements, architecture, calculations, reviews, and reports |
+| `circuit/` | PFC and isolated converter simulation models |
+| `control/` | Control modeling, analysis, and implementation studies |
+| `cad/` | Parametric enclosure and component CAD |
+| `mechanical/` | Structural analysis models and automation |
+| `thermal/` | Thermal and airflow simulation cases |
+| `modelica/` | System-level energy and behavioral models |
+| `automation/` | Reproducible engineering workflow scripts |
+| `ai_agent/` | AI-assisted design prototype and evaluations |
+| `tests/` | Automated software and repository checks |
+
+## Current Status
+
+**Milestone 1: Repository setup**
+
+The repository structure, development configuration, validation script, tests,
+and continuous-integration workflow are being established.
+
+See ROADMAP.md for the planned development sequence.
+
+## Quick Start
+
+Create a Python virtual environment and install development dependencies:
+
+```bash
+python -m venv .venv
+python -m pip install -e ".[dev]"
