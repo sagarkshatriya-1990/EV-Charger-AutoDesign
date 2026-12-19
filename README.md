@@ -60,12 +60,19 @@ requirements and architecture decisions.
 
 ## Current Status
 
-**Milestone 1: Repository setup**
+**Milestone 1, Lesson 1 completed**
 
-The repository structure, development configuration, validation script, tests,
-and continuous-integration workflow are being established.
+The repository now includes:
 
-See ROADMAP.md for the planned development sequence.
+- A multidisciplinary engineering folder structure
+- A reproducible Python bootstrap utility
+- Automated repository-structure tests
+- Python linting and project configuration
+- A GitHub Actions validation workflow
+- An initial project roadmap and engineering disclaimer
+
+**Next:** Establish the project charter, stakeholders, system boundary, intended
+use cases, and assumptions.
 
 ## Quick Start
 
