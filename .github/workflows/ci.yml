@@ -44,3 +44,6 @@ jobs:
 
       - name: Run tests
         run: python -m pytest
+      
+      - name: Validate engineering documentation
+        run: python automation/validate_documentation.py

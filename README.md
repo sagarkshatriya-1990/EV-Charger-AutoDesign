@@ -98,3 +98,33 @@ The repository source is licensed under the Apache License 2.0; see
 licenses and terms. Imported models, datasets, CAD libraries, and simulation
 components must only be used when their licenses permit the intended purpose
 and must retain required notices and attribution.
+
+## Engineering Development Process
+
+This project follows a requirements-driven,
+evidence-based engineering development approach.
+
+Engineering work includes:
+
+- Documented objectives
+- Controlled assumptions
+- Traceable requirements
+- Architecture decision records
+- Automated quality checks
+- Design reviews
+- Reproducible simulations
+- Validation documentation
+
+See:
+
+- docs/project_charter.md
+- docs/development_standards.md
+- CONTRIBUTING.md
+- docs/architecture/decision_template.md
+
+## Development Progress
+
+Milestone 1:
+
+- [x] Lesson 1: Repository setup
+- [x] Lesson 2: Engineering governance
