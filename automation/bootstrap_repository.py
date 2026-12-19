@@ -71,6 +71,14 @@ def create_structure(root: Path) -> None:
     for relative_directory in REQUIRED_DIRECTORIES:
         directory = root / relative_directory
         directory.mkdir(parents=True, exist_ok=True)
+        create_readme(
+            directory=directory,
+            title=relative_directory.replace("/", " ").replace("_", " ").title(),
+            description=SECTION_DESCRIPTIONS.get(
+                relative_directory.split("/", maxsplit=1)[0],
+                "Engineering content for this repository area.",
+            ),
+        )
 
     for section, description in SECTION_DESCRIPTIONS.items():
         create_readme(
