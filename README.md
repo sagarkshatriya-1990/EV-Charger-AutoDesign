@@ -1,6 +1,6 @@
 # 11 kW Bidirectional EV Charger Automated Design Platform
 
-https://github.com/YOUR_USERNAME/EV-Charger-AutoDesign/actions/workflows/ci.yml/badge.svg](https://github.com/YOUR_USERNAME/EV-Charger-AutoDesign/actions/workflows/ci.yml)
+[![CI](https://github.com/sagarkshatriya-1990/EV-Charger-AutoDesign/actions/workflows/ci.yml/badge.svg)](https://github.com/sagarkshatriya-1990/EV-Charger-AutoDesign/actions/workflows/ci.yml)
 
 ## Overview
 
