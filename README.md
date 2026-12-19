@@ -81,3 +81,20 @@ Create a Python virtual environment and install development dependencies:
 ```bash
 python -m venv .venv
 python -m pip install -e ".[dev]"
+```
+
+## Engineering Disclaimer
+
+This repository is for educational and preliminary engineering demonstration
+only. It does not provide construction-ready designs, certified safety
+controls, or production release documentation. Any real implementation requires
+qualified engineering review, applicable standards compliance, and controlled
+validation at the component, subsystem, and system levels.
+
+## Licensing and Third-Party Restrictions
+
+The repository source is licensed under the Apache License 2.0; see
+[LICENSE](LICENSE). Third-party tools and libraries remain subject to their own
+licenses and terms. Imported models, datasets, CAD libraries, and simulation
+components must only be used when their licenses permit the intended purpose
+and must retain required notices and attribution.

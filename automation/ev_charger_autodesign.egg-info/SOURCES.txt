@@ -1,8 +1,0 @@
-README.md
-bootstrap_repository.py
-pyproject.toml
-ev_charger_autodesign.egg-info/PKG-INFO
-ev_charger_autodesign.egg-info/SOURCES.txt
-ev_charger_autodesign.egg-info/dependency_links.txt
-ev_charger_autodesign.egg-info/requires.txt
-ev_charger_autodesign.egg-info/top_level.txt
