@@ -4,7 +4,6 @@ from pathlib import Path
 
 from automation.bootstrap_repository import REQUIRED_DIRECTORIES
 
-
 REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
 
 
