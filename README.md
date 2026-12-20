@@ -128,3 +128,34 @@ Milestone 1:
 
 - [x] Lesson 1: Repository setup
 - [x] Lesson 2: Engineering governance
+
+## Requirements Engineering
+
+Milestone 2 establishes the preliminary
+requirements baseline for the platform.
+
+Deliverables include:
+
+- System requirements specification
+- Electrical specifications
+- Operating modes
+- Machine-readable requirements database
+- Requirements traceability matrix
+- Standards applicability review
+- Python requirements validator
+- Automated requirements tests
+
+Details:
+
+docs/requirements/README.md
+
+## Development Progress
+
+- [x] Milestone 1: Repository Setup
+- [x] Milestone 2: Requirements Engineering
+- [ ] Milestone 3: System Architecture
+- [ ] Milestone 4: PFC Simulation Automation
+- [ ] Milestone 5: DAB Simulation Automation
+
+Requirements are preliminary and subject
+to engineering review.
