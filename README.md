@@ -183,10 +183,35 @@ performance validation remain open.
 
 docs/architecture/README.md
 
+## Milestone 4: PFC Simulation Automation
+
+The project includes an initial automated
+ngspice simulation workflow.
+
+### Implemented
+
+- JSON-driven simulation parameters
+- Python-generated SPICE netlist
+- Three-phase grid operating-point model
+- Automated transient simulation
+- Waveform data extraction
+- Engineering report generation
+- Python unit tests
+
+### Model Status
+
+Preliminary prescribed-current model.
+
+The simulation does not yet include
+switching-level PFC operation or
+closed-loop current control.
+
+See circuit/ngspice/README.md.
+
 ## Development Progress
 
 - [x] Milestone 1: Repository Setup
 - [x] Milestone 2: Requirements Engineering
 - [x] Milestone 3: System Architecture
-- [ ] Milestone 4: PFC Simulation Automation
+- [x] Milestone 4: PFC Simulation Automation
 - [ ] Milestone 5: DAB Simulation Automation

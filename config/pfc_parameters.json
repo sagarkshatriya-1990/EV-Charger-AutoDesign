@@ -1,0 +1,27 @@
+{
+  "project": "EV Charger AutoDesign",
+  "model": "Three-Phase Averaged PFC Interface",
+  "model_version": "0.1",
+
+  "grid": {
+    "voltage_line_line_rms_v": 400,
+    "frequency_hz": 50,
+    "phases": 3
+  },
+
+  "converter": {
+    "rated_output_power_w": 11000,
+    "nominal_dc_link_voltage_v": 750,
+    "assumed_efficiency": 0.95,
+    "assumed_power_factor": 1.0
+  },
+
+  "dc_link": {
+    "capacitance_f": 0.002
+  },
+
+  "simulation": {
+    "stop_time_s": 0.12,
+    "max_step_s": 0.0001
+  }
+}

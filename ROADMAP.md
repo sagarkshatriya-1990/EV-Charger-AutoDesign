@@ -28,10 +28,10 @@
 
 ## Milestone 4: PFC Simulation Automation
 
-- [ ] Create baseline PFC analytical model
-- [ ] Create parameterized simulation model
-- [ ] Automate simulation execution
-- [ ] Extract electrical performance metrics
+- [x] Create baseline PFC analytical model
+- [x] Create parameterized simulation model
+- [x] Automate simulation execution
+- [x] Extract electrical performance metrics
 
 ## Milestone 5: DAB Converter Simulation Automation
 
