@@ -47,3 +47,6 @@ jobs:
       
       - name: Validate engineering documentation
         run: python automation/validate_documentation.py
+        
+      - name: Validate engineering requirements
+        run: python automation/validate_requirements.py

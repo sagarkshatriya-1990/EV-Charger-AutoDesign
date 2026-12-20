@@ -1,0 +1,14 @@
+id,category,requirement,verification,status
+SYS-REQ-001,Power,The system shall support 11 kW nominal power transfer,Simulation,Draft
+SYS-REQ-002,Operation,The system shall model G2V and V2G operation,Simulation,Draft
+SYS-REQ-003,Grid,The preliminary model shall support a 400 V three-phase nominal grid,Simulation,Proposed
+SYS-REQ-004,Battery,The preliminary model shall support a 300 V to 500 V battery range,Simulation,Proposed
+SYS-REQ-005,Isolation,The selected architecture shall include galvanic isolation,Inspection,Proposed
+SYS-REQ-006,Efficiency,The design shall target at least 95 percent rated-power efficiency,Analysis,Proposed
+SYS-REQ-007,Control,The platform shall model digital converter control loops,Simulation,Draft
+SYS-REQ-008,Thermal,The platform shall evaluate component thermal performance,Simulation,Draft
+SYS-REQ-009,Mechanical,The platform shall evaluate structural performance,Simulation,Draft
+SYS-REQ-010,Automation,The platform shall execute repeatable engineering analyses,Test,Draft
+SYS-REQ-011,Protection,The system model shall investigate defined electrical faults,Simulation,Draft
+SYS-REQ-012,Documentation,The platform shall maintain requirements traceability,Inspection,Draft
+SYS-REQ-013,DCLink,The preliminary model shall use a 750 V nominal DC link,Simulation,Proposed
