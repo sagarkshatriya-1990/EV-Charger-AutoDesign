@@ -11,20 +11,20 @@
 
 ## Milestone 2: Requirements Engineering
 
-- [ ] Define stakeholders and use cases
-- [ ] Establish system boundary
-- [ ] Define operating modes
-- [ ] Define electrical requirements
-- [ ] Define safety and environmental requirements
-- [ ] Create requirements traceability matrix
+- [x] Define stakeholders and use cases
+- [x] Establish system boundary
+- [x] Define operating modes
+- [x] Define electrical requirements
+- [x] Define safety and environmental requirements
+- [x] Create requirements traceability matrix
 
 ## Milestone 3: System Architecture
 
-- [ ] Compare candidate PFC topologies
-- [ ] Compare isolated DC-DC topologies
-- [ ] Define preliminary interfaces
-- [ ] Create system block diagrams
-- [ ] Record architecture decisions
+- [x] Compare candidate PFC topologies
+- [x] Compare isolated DC-DC topologies
+- [x] Define preliminary interfaces
+- [x] Create system block diagrams
+- [x] Record architecture decisions
 
 ## Milestone 4: PFC Simulation Automation
 

@@ -50,3 +50,6 @@ jobs:
         
       - name: Validate engineering requirements
         run: python automation/validate_requirements.py
+
+      - name: Run architecture analysis
+        run: python automation/architecture_analysis.py

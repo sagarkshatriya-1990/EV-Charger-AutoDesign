@@ -149,13 +149,44 @@ Details:
 
 docs/requirements/README.md
 
+Requirements are preliminary and subject
+to engineering review.
+
+## Milestone 3: System Architecture
+
+The preliminary system architecture includes:
+
+- Three-phase bidirectional active front end
+- High-voltage DC link
+- Isolated Dual Active Bridge converter
+- Battery interface
+- Digital control architecture
+- Engineering interface definitions
+
+### Architecture Deliverables
+
+- System architecture specification
+- PFC topology comparison
+- DAB architecture specification
+- Interface control document
+- Architecture decision record
+- Machine-readable JSON configuration
+- Python architecture calculations
+- Automated validation tests
+
+### Architecture Status
+
+Preliminary simulation baseline.
+
+Hardware topology selection and
+performance validation remain open.
+
+docs/architecture/README.md
+
 ## Development Progress
 
 - [x] Milestone 1: Repository Setup
 - [x] Milestone 2: Requirements Engineering
-- [ ] Milestone 3: System Architecture
+- [x] Milestone 3: System Architecture
 - [ ] Milestone 4: PFC Simulation Automation
 - [ ] Milestone 5: DAB Simulation Automation
-
-Requirements are preliminary and subject
-to engineering review.
