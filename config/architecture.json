@@ -1,0 +1,30 @@
+{
+  "project": {
+    "name": "11 kW Bidirectional EV Charger",
+    "version": "0.1",
+    "status": "preliminary"
+  },
+  "system": {
+    "rated_power_w": 11000,
+    "bidirectional": true,
+    "isolated": true
+  },
+  "grid": {
+    "phases": 3,
+    "voltage_line_line_rms_v": 400,
+    "frequency_hz": 50,
+    "assumed_power_factor": 0.99
+  },
+  "dc_link": {
+    "nominal_voltage_v": 750
+  },
+  "battery": {
+    "minimum_voltage_v": 300,
+    "maximum_voltage_v": 500
+  },
+  "conversion": {
+    "afe_topology": "two_level",
+    "dc_dc_topology": "DAB",
+    "assumed_overall_efficiency": 0.95
+  }
+}
