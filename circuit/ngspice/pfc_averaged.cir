@@ -1,0 +1,27 @@
+Three-phase prescribed-current PFC interface
+* Preliminary non-switching operating-point surrogate
+
+* Balanced three-phase voltage sources
+Va a 0 SIN(0 326.598632371 50 0 0 0)
+Vb b 0 SIN(0 326.598632371 50 0 0 -120)
+Vc c 0 SIN(0 326.598632371 50 0 0 120)
+
+* Prescribed sinusoidal grid currents
+Ia a 0 SIN(0 23.635427343 50 0 0 0)
+Ib b 0 SIN(0 23.635427343 50 0 0 -120)
+Ic c 0 SIN(0 23.635427343 50 0 0 120)
+
+* Independent DC operating-point surrogate
+Idc 0 dc DC 14.666666667
+Rload dc 0 51.136363636
+Clink dc 0 0.002000000 IC=750.000000000
+
+.control
+set wr_vecnames
+set wr_singlescale
+tran 0.0001 0.12 0 0.0001 uic
+wrdata circuit/ngspice/results/pfc_waveforms.dat v(a) v(b) v(c) i(va) i(vb) i(vc) v(dc)
+quit
+.endc
+
+.end
