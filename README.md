@@ -208,10 +208,39 @@ closed-loop current control.
 
 See circuit/ngspice/README.md.
 
+## Milestone 5: DAB Simulation Automation
+
+The project now includes a preliminary
+Dual Active Bridge design and simulation
+automation framework.
+
+Implemented capabilities:
+
+- SPS power-transfer calculations
+- Phase-shift solver
+- Forward and reverse power flow
+- Battery-voltage operating-range analysis
+- Python-generated ngspice model
+- Automated simulation execution
+- Inductor current analysis
+- Preliminary resistive loss calculation
+- Engineering report generation
+
+### Engineering Status
+
+The model uses ideal bipolar bridge
+voltage sources and primary-referred
+transformer voltage scaling.
+
+Detailed switching losses,
+transformer magnetics, ZVS,
+closed-loop control, and hardware
+validation remain future activities.
+
 ## Development Progress
 
 - [x] Milestone 1: Repository Setup
 - [x] Milestone 2: Requirements Engineering
 - [x] Milestone 3: System Architecture
 - [x] Milestone 4: PFC Simulation Automation
-- [ ] Milestone 5: DAB Simulation Automation
+- [x] Milestone 5: DAB Simulation Automation
