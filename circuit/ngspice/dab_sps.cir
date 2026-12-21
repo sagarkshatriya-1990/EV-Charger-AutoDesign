@@ -1,0 +1,25 @@
+DAB SPS primary-referred switching surrogate
+* Ideal bipolar square-wave bridges
+* No explicit transformer or semiconductor models
+
+Vpri pri 0 PULSE(
++ -750 750
++ 3.5708994926713624e-06 5e-08 5e-08
++ 9.950000000000001e-06 2e-05)
+
+Vsec sec 0 PULSE(
++ -750.0 750.0
++ 0 5e-08 5e-08
++ 9.950000000000001e-06 2e-05)
+
+Ltransfer pri intermediate 7.5e-05
+Rseries intermediate sec 0.2
+
+.control
+set wr_singlescale
+tran 1e-07 0.003 0 1e-07
+wrdata circuit/ngspice/results/dab_waveforms.dat v(pri) v(sec) i(ltransfer)
+quit
+.endc
+
+.end

@@ -61,3 +61,6 @@ jobs:
 
       - name: Run PFC simulation
         run: python automation/run_pfc.py
+      
+      - name: Run DAB simulation
+        run: python automation/run_dab.py

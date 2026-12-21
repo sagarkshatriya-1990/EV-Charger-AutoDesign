@@ -1,0 +1,24 @@
+{
+  "project": "11 kW Bidirectional EV Charger",
+  "model": "DAB SPS Switching Surrogate",
+  "version": "0.1",
+  "status": "preliminary",
+
+  "dab": {
+    "rated_power_w": 11000,
+    "dc_link_voltage_v": 750,
+    "battery_voltage_nominal_v": 400,
+    "battery_voltage_min_v": 300,
+    "battery_voltage_max_v": 500,
+    "transformer_turns_ratio": 1.875,
+    "switching_frequency_hz": 50000,
+    "transfer_inductance_h": 0.000075,
+    "series_resistance_ohm": 0.2
+  },
+
+  "simulation": {
+    "duration_s": 0.003,
+    "time_step_s": 0.0000001,
+    "power_direction": "V2G"
+  }
+}
