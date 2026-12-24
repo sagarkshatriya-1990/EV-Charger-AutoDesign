@@ -64,3 +64,9 @@ jobs:
       
       - name: Run DAB simulation
         run: python automation/run_dab.py
+
+      - name: Run DAB control design
+        run: python control/python_control/dab_current_control.py
+
+      - name: Generate control Bode plot
+        run: python control/python_control/generate_bode.py

@@ -1,0 +1,33 @@
+{
+  "project": "11 kW Bidirectional EV Charger",
+  "model": "DAB Battery Current Control",
+  "version": "0.1",
+  "status": "preliminary",
+
+  "dab": {
+    "primary_voltage_v": 750,
+    "battery_voltage_v": 400,
+    "rated_power_w": 11000,
+    "turns_ratio": 1.875,
+    "switching_frequency_hz": 50000,
+    "transfer_inductance_h": 0.000075
+  },
+
+  "plant": {
+    "time_constant_s": 0.001
+  },
+
+  "controller": {
+    "target_bandwidth_hz": 100,
+    "sampling_period_s": 0.00005,
+    "minimum_phase_shift": 0.0,
+    "maximum_phase_shift": 0.5
+  },
+
+  "simulation": {
+    "initial_current_a": 18,
+    "final_current_a": 25,
+    "step_time_s": 0.01,
+    "duration_s": 0.06
+  }
+}
