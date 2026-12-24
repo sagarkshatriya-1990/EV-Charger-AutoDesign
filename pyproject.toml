@@ -24,12 +24,16 @@ keywords = [
 [project.optional-dependencies]
 dev = [
     "pytest>=8.0",
-    "ruff>=0.6"
+    "ruff>=0.6",
+    "control>=0.10",
+    "numpy>=1.26",
+    "scipy>=1.12",
+    "matplotlib>=3.8"
 ]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-pythonpath = ["."]
+pythonpath = [".", "control"]
 addopts = "-ra"
 
 [tool.setuptools]

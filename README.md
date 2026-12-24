@@ -237,6 +237,41 @@ transformer magnetics, ZVS,
 closed-loop control, and hardware
 validation remain future activities.
 
+## Milestone 6: Control-Loop Automation
+
+The project now includes a preliminary
+Python-based DAB current-control framework.
+
+### Capabilities
+
+- Small-signal plant modeling
+- PI controller design
+- Continuous-time stability analysis
+- Bode plot generation
+- Digital current-loop simulation
+- Current-reference tracking
+- Automated engineering reporting
+- Python unit testing
+
+### Current Status
+
+DAB average battery-current control:
+Preliminary behavioral model implemented.
+
+Grid-side current control:
+Pending.
+
+DC-link voltage control:
+Pending.
+
+Battery voltage regulation:
+Pending.
+
+Switching-level closed-loop validation:
+Pending.
+
+See control/python_control/README.md.
+
 ## Development Progress
 
 - [x] Milestone 1: Repository Setup
@@ -244,3 +279,4 @@ validation remain future activities.
 - [x] Milestone 3: System Architecture
 - [x] Milestone 4: PFC Simulation Automation
 - [x] Milestone 5: DAB Simulation Automation
+- [x] Milestone 6: Control-Loop Automation
